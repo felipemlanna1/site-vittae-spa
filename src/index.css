@@ -1,0 +1,16 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Nunito Sans', sans-serif; color: #2d2d2d; background: #f5f2ef; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+ul, ol { list-style: none; }
+img { max-width: 100%; display: block; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+:root {
+  --primary: #5b7a6b; --accent: #a8c5b8; --accent-dark: #3d5c4e; --bg: #f5f2ef;
+  --surface: #fff; --text: #2d2d2d; --text-light: #6b7b72; --text-muted: #9aaa9f;
+  --border: #ddd8d2; --heading: 'Marcellus', Georgia, serif;
+  --body: 'Nunito Sans', sans-serif; --max-w: 1200px;
+}
+::selection { background: rgba(168,197,184,0.3); }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
